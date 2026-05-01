@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&display=swap");
+
+/* @font-face {
+  font-family: "PlaywriteBR";
+  src: url("/assets/font/PlaywriteBR-Regular.ttf") format("truetype");
+} */
+
+.font-class {
+  /* font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif; */
+
+  /* font-family: "PlaywriteBR", sans-serif; */
+
+  font-family: "Noto Sans Georgian", sans-serif;
+}
+
+.pseudo-class::first-letter {
+  font-size: 2em;
+  background-color: red;
+}
+
+.pseudo-class::first-line {
+  background: green;
+}
+
+.pseudo-class::before {
+  content: "🎨";
+}
+
+.pseudo-class::after {
+  content: "🎨";
+}
+
+.pseudo-class-class li:first-child {
+  background-color: red;
+}
+
+.pseudo-class-class li:last-child {
+  background-color: green;
+}
+
+.pseudo-class-class li:only-child {
+  background-color: blue;
+}
+
+/* .pseudo-class-class li:nth-child(5) {
+  background-color: purple;
+} */
+
+/* .pseudo-class-class li:nth-child(even) {
+  background-color: purple;
+} */
+
+/* .pseudo-class-class li:nth-child(odd) {
+  background-color: purple;
+} */
+
+a[rel] {
+  color: red;
+}
+
+input[type="text"] {
+  color: red;
+}
+
+a[href^="http"] {
+  background-color: yellow;
+}
+
+a[href$="embed"] {
+  font-size: 20px;
+}
+
+input[class*="input-class"] {
+  border: 3px solid red;
+}
+
+.linear-gradient,
+.linear-gradient-repeating,
+.radial-gradient,
+.radial-gradient-repeating {
+  width: 100px;
+  height: 100px;
+}
+
+.linear-gradient {
+  background: linear-gradient(to left, red, yellow, green);
+}
+
+.linear-gradient-repeating {
+  width: 1000px;
+  background: repeating-linear-gradient(to left, red, yellow 10px, green 10px);
+}
+
+.radial-gradient {
+  background: radial-gradient(red, yellow, green);
+}
+
+.radial-gradient-repeating {
+  width: 500px;
+  height: 500px;
+  background: repeating-radial-gradient(red, yellow 10px, green 10px);
+}
+
+.transition-div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  transition: all 1s ease-in-out;
+
+  transition-timing-function: linear;
+  transition-timing-function: ease;
+
+  animation: slide-right 1s ease-in-out infinite;
+  animation-iteration-count: infinite;
+  animation-duration: 5s;
+  animation-delay: 1s;
+
+
+  /* transform: translate(100px, 100px); */
+  /* transform: translateY(100px) translateX(100px) scale(0.5) rotate(45deg), ; */
+  /* transform: rotate3d(1, 2, 1, 45deg); */
+}
+
+.transition-div:hover {
+  width: 200px;
+  height: 200px;
+  background-color: green;
+}
+
+@keyframes slide-right {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(100px);
+  }
+}

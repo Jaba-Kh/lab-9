@@ -1,0 +1,33 @@
+@use "_settings" as *;
+
+body {
+  ul {
+    li {
+      color: $main-color;
+    }
+
+    &:hover {
+      li {
+        color: blue;
+      }
+    }
+  }
+}
+
+@function calculate($multiplier) {
+  @return 50 * $multiplier;
+}
+
+@mixin background-green-box {
+  width: calculate(4px);
+  height: calculate(4px);
+  background: red;
+}
+
+.linear-gradient {
+  @include background-green-box;
+}
+
+.radial-gradient-repeating {
+  @include background-green-box;
+}
